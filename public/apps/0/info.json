@@ -1,0 +1,32 @@
+{
+  "created": 1756881546490,
+  "description": "",
+  "id": "0",
+  "modified": 1756884650783,
+  "owner": "LM_Dev",
+  "tags": [
+    "lm",
+    "app"
+  ],
+  "thumbnail": null,
+  "title": "Market Insights AI 1",
+  "type": "Web Experience",
+  "snippet": "",
+  "typeKeywords": [
+    "Copy Item",
+    "EXB Experience",
+    "JavaScript",
+    "Ready To Use",
+    "status: Draft",
+    "version:1.18.0",
+    "Web Application",
+    "Web Experience",
+    "Web Mapping Application",
+    "Web Page",
+    "Web Site"
+  ],
+  "portalUrl": "https://locaitionmatters.maps.arcgis.com",
+  "username": "LM_Dev",
+  "name": "Market Insights AI 1",
+  "isLocalApp": true
+}
